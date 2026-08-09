@@ -1,0 +1,6 @@
+{
+  "name": "LoDo",
+  "description": "Real-Time Credit Marketplace & Financial Telemetry app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
