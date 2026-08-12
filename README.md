@@ -1,1 +1,0 @@
-Project LoDo is a digital credit orchestration platform designed to simplify access to credit by connecting verified borrowers with competing lenders through a unified identity, consent-driven data layer, and intelligent routing engine.
